@@ -19,3 +19,5 @@ To create an engaging website for curious alchemists to explore and experiment w
 
 > De assets die momenteel in de API staan kunnen we helaas niet aanleveren in SVG omdat deze
 > gegenereerd zijn door AI.
+
+
