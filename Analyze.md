@@ -1,9 +1,11 @@
 ## De/briefing 
 [Google doc](https://docs.google.com/document/d/1DjMof0K2hnSn9o_z1vrEvU9ACUPvj2kIFHQMKEhOH1E/edit#heading=h.oea9euf0y1rh)
 
-### goal 
+### Goal 
+To create an engaging website for alchemists to explore ingredients and brew unique potions. Emphasize creativity and accessibility with captivating animations and designs. Showcase the magic of potion-making in an educational and enchanting way.
 
 ### approach
+
 
 # Feedback opdrachtgever
 
