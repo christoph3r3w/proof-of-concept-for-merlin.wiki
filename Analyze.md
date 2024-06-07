@@ -12,7 +12,7 @@ To create an engaging website for curious alchemists to explore and experiment w
 > Hoi team,
 > Hierbij nog wat feedack op de debriefing van gister.
 
-> - Oplevering 19/06/2024
+> Oplevering 19/06/2024
 
 > De randvoorwaarden zijn op het moment genoteerd als een omschrijving maar het zou fijn zijn
 > als jullie deze puntgewijs zouden kunnen noteren zodat er meer overzicht is over wat de voorwaarden zijn.
