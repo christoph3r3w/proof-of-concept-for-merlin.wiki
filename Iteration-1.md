@@ -1,4 +1,4 @@
-# Design 
+# Design / Build
 
 They initially gave us a design idea, but I decided to ditch it and go with my concept since they wanted a reimagined version of theirs. 
 <img width="300" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/02807567-f0f0-4dd8-b4cc-80e894685e62">
