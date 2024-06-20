@@ -1,12 +1,12 @@
-# Design 
+# Design / Build
 
-# components/feature 1
+# Game logic 
 
 ## html
 ## CSS
 ## server-side / cleint-side
 
-# components/feature 2
+# Bad-brew page 2
 
 ## html
 ## CSS
