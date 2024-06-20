@@ -44,6 +44,8 @@ the website received 60 points for performance
 
 ## HTML validation.
 
+**the results:**
+
 
 <img width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/0a4129b3-d3d7-4dad-9d6a-bd0f3a00b434">
 
@@ -51,8 +53,16 @@ the website received 60 points for performance
 
 <br>
 <br>
-<br>
 
 <img width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/df19af95-550f-4dda-8c0b-19bc799e99f9">
 
-> was missing alt tags and used the value attribute in an unnecessary way  
+<br>
+<br>
+
+> was missing alt tags and used the value attribute in an unnecessary way. which i fixed 
+
+<img width="400" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/77866a6a-3fb1-45b3-88eb-331a3189b210">
+
+<img width="400" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/94864387-4623-449f-84d9-548ea7495c38">
+
+
