@@ -3,6 +3,8 @@
 They initially gave us a design idea, but I decided to ditch it and go with my concept since they wanted a reimagined version of theirs. 
 <img width="300" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/02807567-f0f0-4dd8-b4cc-80e894685e62">
 
+
+
 <br>
 <br>
 
@@ -20,7 +22,11 @@ They initially gave us a design idea, but I decided to ditch it and go with my c
 
 <img  width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/3926650d-fba6-4666-8f64-a5a032027220">
 
+&darr;
+
 <img  width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/32f2fa81-fbfe-4e70-8c27-140912f9aaad">
+
+&darr;
 
 <img  width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/022475e6-3dbe-44c7-bf65-e9f0ca1a2ca3">
 
@@ -80,7 +86,11 @@ They initially gave us a design idea, but I decided to ditch it and go with my c
 
 <img  width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/24e40e7b-49b1-4534-98b3-e324f6a21d2f">
 
+&darr;
+
 <img  width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/38e1d270-fcff-44b2-8e21-f42d4dc77f6c">
+
+&darr;
 
 <img  width="700" src="https://github.com/christoph3r3w/proof-of-concept-for-merlin/assets/144007933/e0fe6975-36a1-4ece-8572-29ad53a673d4">
 
