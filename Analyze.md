@@ -9,6 +9,7 @@ To create an engaging website for curious alchemists to explore and experiment w
 
 # Feedback opdrachtgever
 
+### week 1
 > Hoi team,
 > Hierbij nog wat feedack op de debriefing van gister.
 
@@ -19,5 +20,25 @@ To create an engaging website for curious alchemists to explore and experiment w
 
 > De assets die momenteel in de API staan kunnen we helaas niet aanleveren in SVG omdat deze
 > gegenereerd zijn door AI.
+
+<br>
+
+### week 2
+
+* Als je checkboxes gebruikt in plaats van Radio buttons, dan kan je ook elementen (die bijvoorbeeld alleen zijn) ook weer deselecteren.
+* Vergeet niet de styling van de ingredients en potion list. Dit is ook belangrijk voor de user experience. Als je bijvoorbeeld hovert over een ingredient, valt soms de text gedeeltelijk buiten de borders.
+* Tof dat je helemaal rogue bent gegaan. Probeer er nog voor te zorgen dat het voor de gebruiker ook duidelijk is wat deze moet doen (door bijvoorbeeld een zero-state of iets dergelijks).
+* Ook missen we nog het tonen van het brouwen en de potion
+
+<br>
+
+### week 3 
+
+Heeft niet teveel veranderd sinds de laatste keer dat we spraken
++ heeft het extreem eigen en uniek gemaakt
++ Leuk dat je een lives system hebt gebouwd in dit project
++ Heeft wel een leuke animatie gemaakt voor het mixen van de ingredienten 
+- Heeft toffe RPG stats toegevoegd, maar dat is alleen zichtbaar in terminal
+- Heel uniek, maar het voelt nog niet af
 
 
