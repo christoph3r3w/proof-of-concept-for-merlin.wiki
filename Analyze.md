@@ -41,4 +41,4 @@ Heeft niet teveel veranderd sinds de laatste keer dat we spraken
 - Heeft toffe RPG stats toegevoegd, maar dat is alleen zichtbaar in terminal
 - Heel uniek, maar het voelt nog niet af
 
-
+[criteria's](https://github.com/christoph3r3w/proof-of-concept-for-merlin/blob/main/docs/INSTRUCTIONS.md)
