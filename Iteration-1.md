@@ -66,11 +66,12 @@ They initially gave us a design idea, but I decided to ditch it and go with my c
 ```
 > ### commits
 
-> https://github.com/fdnd-task/proof-of-concept/commit/3c4d0d011b27ae48618a2381b4653910c223bdb4
+> * https://github.com/fdnd-task/proof-of-concept/commit/3c4d0d011b27ae48618a2381b4653910c223bdb4
 
-> https://github.com/fdnd-task/proof-of-concept/commit/745864f5ea572d7e2a8310e67c88bbaead5809e3
+> * https://github.com/fdnd-task/proof-of-concept/commit/745864f5ea572d7e2a8310e67c88bbaead5809e3
 
 ## server-side / client-side
+?
 
 <br>
 <br>
@@ -121,9 +122,9 @@ They initially gave us a design idea, but I decided to ditch it and go with my c
 
 > ### commits
 
-> https://github.com/fdnd-task/proof-of-concept/commit/acb8fb3bbb98d41500b109b2773120ee71d9ebc2
+> * https://github.com/fdnd-task/proof-of-concept/commit/acb8fb3bbb98d41500b109b2773120ee71d9ebc2
 
-> https://github.com/fdnd-task/proof-of-concept/commit/fd1bfe2f79749e8f1cfc88a8c78d05b8182d66a2
+> * https://github.com/fdnd-task/proof-of-concept/commit/fd1bfe2f79749e8f1cfc88a8c78d05b8182d66a2
 
 <br>
 
