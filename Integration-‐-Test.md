@@ -5,12 +5,12 @@ All the integration went through GitHub Desktop with partial commits, and the si
 > site : https://book-of-potions.onrender.com/
 
 # Test 
-** User test**
+## User test
 
 Kaan: Je site is well duidelijk met wat je moet done en hoe alles werkt.
 Alleen je ziet niet snel dat je levels hebt en welke ingredienten je moet gebruiken. Voor de rest is het wel een nette UI alles is smooth je kan snel switchen tussen de componentes/secties van de site om meer informatie eruit te krijgen. Het is ook een duidelijk progressie (dus je krijgt je begin scherm met potions ingredienten en dan kan e ze kiezen vervolgens klik je op stir en krijg je t scherm met de potion die je hebt gemaakt).
 
-**I tested the website for accessibility and performance since those were the essential aspects to test. **
+**I tested the website for accessibility and performance since those were the essential aspects to test.**
 
 ## lighthouse
 First, I did a Lighthouse test 
